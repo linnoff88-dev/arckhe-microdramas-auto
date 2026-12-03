@@ -7,7 +7,7 @@
   camera         ffmpeg: zoom/pan/tremor sobre a imagem parada     — todo plano com fala
   montar         ffmpeg: planos + vozes + legenda → episódio 9:16
 
-Origem: motor-microdramas/motor/provedores.py (inematds, MIT), medições de 30/11/2026.
+Origem: motor-microdramas/motor/provedores.py (linnoff88-dev, MIT), medições de 30/11/2026.
 Nenhuma chave no código: AGNES_API_KEY vem do ambiente ou do .env na raiz do kit.
 """
 import base64, json, math, os, re, shutil, subprocess, time, urllib.error, urllib.request

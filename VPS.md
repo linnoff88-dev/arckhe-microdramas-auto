@@ -19,7 +19,7 @@ gerado dentro da VPS e os timers ligados por dias. Se algo falhar, a linha vai n
 ## Passo a passo
 
 1. **Copie o kit para a VPS.**
-   `git clone https://github.com/inematds/microdramas-auto && cd microdramas-auto`
+   `git clone https://github.com/linnoff88-dev/arckhe-microdramas-auto && cd microdramas-auto`
 2. **Instale.** `bash deploy/install.sh` (pacotes, ambiente Python com edge-tts, Claude Code, testes e
    os timers do systemd do seu usuário).
 3. **Preencha o `.env`** (o instalador criou a partir do `.env.exemplo`, com permissão só sua):

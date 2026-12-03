@@ -1,6 +1,6 @@
 # CLAUDE.md — microdramas-auto
 
-- Conta/autor dos commits: `inematds <inematds@gmail.com>`. Repo `inematds/microdramas-auto`.
+- Conta/autor dos commits: `linnoff88-dev <linnoff88-dev@gmail.com>`. Repo `linnoff88-dev/microdramas-auto`.
 - Núcleo só com biblioteca padrão do Python + ffmpeg + edge-tts. Teste antes de commitar: `python3 -m pytest tests -q`
   (sem rede, sem placa, sem crédito). Fase nova = classe com `nome`, `rodar`, `testar` em `auto/fases.py` + teste.
 - Nada chama serviço de verdade nos testes: LLM, imagem, voz, publicação, medição e Telegram são trocáveis

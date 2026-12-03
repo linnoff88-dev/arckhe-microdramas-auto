@@ -5,7 +5,7 @@ a legenda e a montagem são as mesmas nos três.
 
 | | Ilustrado | Animado | Realista |
 |---|---|---|---|
-| Visual | ilustração de novela, traço limpo, cores fortes | animação 2D/3D estilizada, expressão exagerada | fotografia de cinema, lente 35 mm, pele e luz naturais |
+| Visual | ilustração de novela, traço limpo, cores fortes | animação 2D/3D estilizada, expressão exagerada | fotografia de carckhe, lente 35 mm, pele e luz naturais |
 | Imagem de cada plano | Agnes imagem (grátis) | Agnes imagem | Agnes imagem |
 | Plano com fala | imagem parada + câmera em código | imagem parada + câmera | imagem parada + câmera |
 | Plano-chave sem fala (1 a 3) | câmera em código | **Agnes vídeo** (grátis, keyframe) | **Kling** (pago) |

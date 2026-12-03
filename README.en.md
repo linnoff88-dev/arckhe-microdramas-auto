@@ -1,12 +1,12 @@
 # microdramas-auto
 
-[![microdramas-auto: a new soap opera every day on your VPS](guia/assets/banner-en.jpg)](https://inematds.github.io/microdramas-auto/guia/en/)
+[![microdramas-auto: a new soap opera every day on your VPS](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-microdramas-auto/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
 ## 📖 User guide
 
-Full guide (landing + how to get started, no coding required): **https://inematds.github.io/microdramas-auto/guia/en/**
+Full guide (landing + how to get started, no coding required): **https://linnoff88-dev.github.io/arckhe-microdramas-auto/guia/en/**
 
 Build each phase from scratch: [PLAYBOOK.md](PLAYBOOK.md) (in Portuguese).
 
@@ -20,7 +20,7 @@ You need: a Linux VPS (2 vCPU, 4 GB), Claude Code with your subscription, a free
 
 Open Claude Code on your VPS (or on your computer) and paste:
 
-> Read the repository https://github.com/inematds/microdramas-auto (README, VPS.md, ESTILOS.md and PLAYBOOK.md). Clone the kit onto this machine, run `python3 microauto.py checar` and tell me in plain language what is missing to install and which accounts I need to create. Do not install anything or create any account before my yes. With my yes, follow VPS.md up to step 5 and then open the ideas room with me (PLAYBOOK, phase F2) for my first series.
+> Read the repository https://github.com/linnoff88-dev/arckhe-microdramas-auto (README, VPS.md, ESTILOS.md and PLAYBOOK.md). Clone the kit onto this machine, run `python3 microauto.py checar` and tell me in plain language what is missing to install and which accounts I need to create. Do not install anything or create any account before my yes. With my yes, follow VPS.md up to step 5 and then open the ideas room with me (PLAYBOOK, phase F2) for my first series.
 
 ## The autonomy levels
 
@@ -91,7 +91,7 @@ The tests replace the LLM, image, voice, publishing, measurement and Telegram wi
 
 ## Origin
 
-It was born from [motor-microdramas](https://github.com/inematds/motor-microdramas) (narrative memory and studio mode, AL3) and from [estudio-drama-local](https://github.com/inematds/estudio-drama-local) (which route fits your PC). Where to publish the series: [drama-ia-onde-publicar](https://github.com/inematds/drama-ia-onde-publicar).
+It was born from [motor-microdramas](https://github.com/linnoff88-dev/motor-microdramas) (narrative memory and studio mode, AL3) and from [estudio-drama-local](https://github.com/linnoff88-dev/estudio-drama-local) (which route fits your PC). Where to publish the series: [drama-ia-onde-publicar](https://github.com/linnoff88-dev/drama-ia-onde-publicar).
 
 ## License
 

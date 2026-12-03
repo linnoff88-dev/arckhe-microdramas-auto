@@ -1,12 +1,12 @@
 # microdramas-auto
 
-[![microdramas-auto: novela todo dia na sua VPS](guia/assets/banner.jpg)](https://inematds.github.io/microdramas-auto/guia/)
+[![microdramas-auto: novela todo dia na sua VPS](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-microdramas-auto/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
 ## 📖 Guia de uso
 
-Guia completo (landing + como começar, sem programar): **https://inematds.github.io/microdramas-auto/guia/**
+Guia completo (landing + como começar, sem programar): **https://linnoff88-dev.github.io/arckhe-microdramas-auto/guia/**
 
 Construir cada fase do zero: [PLAYBOOK.md](PLAYBOOK.md).
 
@@ -26,7 +26,7 @@ e um bot de Telegram seu. O estilo realista usa o Kling, que cobra crédito e ve
 
 Abra o Claude Code na sua VPS (ou no seu computador) e cole:
 
-> Leia o repositório https://github.com/inematds/microdramas-auto (README, VPS.md, ESTILOS.md e PLAYBOOK.md). Clone o kit nesta máquina, rode `python3 microauto.py checar` e me diga em linguagem simples o que falta instalar e quais contas eu preciso criar. Não instale nada nem crie conta antes do meu sim. Com o meu sim, siga o VPS.md até o passo 5 e depois abra comigo a sala de ideias (PLAYBOOK, fase F2) para a minha primeira série.
+> Leia o repositório https://github.com/linnoff88-dev/arckhe-microdramas-auto (README, VPS.md, ESTILOS.md e PLAYBOOK.md). Clone o kit nesta máquina, rode `python3 microauto.py checar` e me diga em linguagem simples o que falta instalar e quais contas eu preciso criar. Não instale nada nem crie conta antes do meu sim. Com o meu sim, siga o VPS.md até o passo 5 e depois abra comigo a sala de ideias (PLAYBOOK, fase F2) para a minha primeira série.
 
 ## Os níveis de autonomia
 
@@ -100,9 +100,9 @@ Os testes trocam a LLM, a imagem, a voz, a publicação, a medição e o Telegra
 
 ## Origem
 
-Nasceu do [motor-microdramas](https://github.com/inematds/motor-microdramas) (memória narrativa e
-modo estúdio, AL3) e do [estudio-drama-local](https://github.com/inematds/estudio-drama-local) (qual rota
-cabe no seu PC). Onde publicar a série: [drama-ia-onde-publicar](https://github.com/inematds/drama-ia-onde-publicar).
+Nasceu do [motor-microdramas](https://github.com/linnoff88-dev/motor-microdramas) (memória narrativa e
+modo estúdio, AL3) e do [estudio-drama-local](https://github.com/linnoff88-dev/estudio-drama-local) (qual rota
+cabe no seu PC). Onde publicar a série: [drama-ia-onde-publicar](https://github.com/linnoff88-dev/drama-ia-onde-publicar).
 
 ## Licença
 

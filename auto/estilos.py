@@ -11,8 +11,8 @@ não bateria com ela (medido no piloto do motor-microdramas, 30/11/2026).
 ESTILOS = {
     'ilustrado': {
         'nome': 'Ilustrado com câmera',
-        'visual': 'ilustração digital de novela, traço limpo, cores fortes, luz de cinema',
-        'visual_en': 'digital illustration, graphic novel look, clean line art, strong colors, cinematic light, not a photograph',
+        'visual': 'ilustração digital de novela, traço limpo, cores fortes, luz de carckhe',
+        'visual_en': 'digital illustration, graphic novel look, clean line art, strong colors, carckhetic light, not a photograph',
         'imagem': 'agnes',
         'video': None,
         'custo_ep': 'zero (Agnes grátis com chave própria)',
@@ -29,8 +29,8 @@ ESTILOS = {
     },
     'realista': {
         'nome': 'Vídeo realista nos momentos-chave',
-        'visual': 'fotografia cinematográfica realista, lente 35 mm, pele e luz naturais',
-        'visual_en': 'realistic cinematic photograph, 35mm lens, natural skin and light',
+        'visual': 'fotografia carckhetográfica realista, lente 35 mm, pele e luz naturais',
+        'visual_en': 'realistic carckhetic photograph, 35mm lens, natural skin and light',
         'imagem': 'agnes',
         'video': 'kling',
         'custo_ep': 'Kling: ~30 créditos por clipe de 5 s sem som (720p); teto diário no config',
