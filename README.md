@@ -100,9 +100,9 @@ Os testes trocam a LLM, a imagem, a voz, a publicação, a medição e o Telegra
 
 ## Origem
 
-Nasceu do [motor-microdramas](https://github.com/linnoff88-dev/motor-microdramas) (memória narrativa e
-modo estúdio, AL3) e do [estudio-drama-local](https://github.com/linnoff88-dev/estudio-drama-local) (qual rota
-cabe no seu PC). Onde publicar a série: [drama-ia-onde-publicar](https://github.com/linnoff88-dev/drama-ia-onde-publicar).
+Nasceu do [motor-microdramas](https://github.com/linnoff88-dev/arckhe-motor-microdramas) (memória narrativa e
+modo estúdio, AL3) e do [estudio-drama-local](https://github.com/linnoff88-dev/arckhe-estudio-drama-local) (qual rota
+cabe no seu PC). Onde publicar a série: [drama-ia-onde-publicar](https://github.com/linnoff88-dev/arckhe-drama-ia-onde-publicar).
 
 ## Licença
 

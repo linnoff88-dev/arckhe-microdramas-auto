@@ -1,6 +1,6 @@
 # microdramas-auto
 
-[![microdramas-auto: a new soap opera every day on your VPS](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-microdramas-auto/guia/en/)
+[![microdramas-auto: a new soap opera every day on your VPS](https://linnoff88-dev.github.io/arckhe-microdramas-auto/guia/)](https://linnoff88-dev.github.io/arckhe-microdramas-auto/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -91,7 +91,7 @@ The tests replace the LLM, image, voice, publishing, measurement and Telegram wi
 
 ## Origin
 
-It was born from [motor-microdramas](https://github.com/linnoff88-dev/motor-microdramas) (narrative memory and studio mode, AL3) and from [estudio-drama-local](https://github.com/linnoff88-dev/estudio-drama-local) (which route fits your PC). Where to publish the series: [drama-ia-onde-publicar](https://github.com/linnoff88-dev/drama-ia-onde-publicar).
+It was born from [motor-microdramas](https://github.com/linnoff88-dev/arckhe-motor-microdramas) (narrative memory and studio mode, AL3) and from [estudio-drama-local](https://github.com/linnoff88-dev/arckhe-estudio-drama-local) (which route fits your PC). Where to publish the series: [drama-ia-onde-publicar](https://github.com/linnoff88-dev/arckhe-drama-ia-onde-publicar).
 
 ## License
 

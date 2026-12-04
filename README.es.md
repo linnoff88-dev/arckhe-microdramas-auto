@@ -1,6 +1,6 @@
 # microdramas-auto
 
-[![microdramas-auto: novela todos los días en tu VPS](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-microdramas-auto/guia/es/)
+[![microdramas-auto: novela todos los días en tu VPS](https://linnoff88-dev.github.io/arckhe-microdramas-auto/guia/)](https://linnoff88-dev.github.io/arckhe-microdramas-auto/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -100,9 +100,9 @@ Las pruebas reemplazan el LLM, la imagen, la voz, la publicación, la medición 
 
 ## Origen
 
-Nació de [motor-microdramas](https://github.com/linnoff88-dev/motor-microdramas) (memoria narrativa y
-modo estudio, AL3) y de [estudio-drama-local](https://github.com/linnoff88-dev/estudio-drama-local) (qué ruta
-cabe en tu PC). Dónde publicar la serie: [drama-ia-onde-publicar](https://github.com/linnoff88-dev/drama-ia-onde-publicar).
+Nació de [motor-microdramas](https://github.com/linnoff88-dev/arckhe-motor-microdramas) (memoria narrativa y
+modo estudio, AL3) y de [estudio-drama-local](https://github.com/linnoff88-dev/arckhe-estudio-drama-local) (qué ruta
+cabe en tu PC). Dónde publicar la serie: [drama-ia-onde-publicar](https://github.com/linnoff88-dev/arckhe-drama-ia-onde-publicar).
 
 ## Licencia
 
